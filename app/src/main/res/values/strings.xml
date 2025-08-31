@@ -1,0 +1,27 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">SMS Application</string>
+
+    <!-- Text Labels -->
+    <string name="sms_gateway_label">SMS GATEWAY</string>
+    <string name="home_label">HOME</string>
+    <string name="flight_label">FLIGHT MODE</string>
+
+    <string name="user_id_hint">SMS ID</string>
+    <string name="url_hint">Database URL</string>
+    <string name="intervals_hint">INTERVALS (IN SECONDS)</string>
+    <string name="update">UPDATE</string>
+
+    <string name="check_now_button">CHECK NOW</string>
+    <string name="sent_sms_button">SENT SMS</string>
+    <string name="unsent_sms_button">UNSENT SMS</string>
+    <string name="save_url">Save URL</string>
+    <string name="Send_SMS_button">SEND SMS</string>
+    <string name="Send_SMS_to_Recipients">Send SMS to Recipients</string>
+    <string name="unsent_messages_heading">Unsent Messages</string>
+    <string name="sent_messages_heading">Sent Messages</string>
+    <string name="open">Open Navigation Drawer</string>
+    <string name="close">Close Navigation Drawer</string>
+
+    <item name="headingView" type="id" />
+</resources>
